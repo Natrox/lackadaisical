@@ -313,7 +313,7 @@ function daisy_enc_multi()
 function daisy_dec()
 {
   data=$(cat ${1:-/dev/stdin} | grep -v "#" )
-  echo -e "$data" | cut -d "=" -f 2 | cut -b 2- | head -c -1 | base64 -d
+  echo -e "$data" | cut -d "=" -f 2- | cut -b 2- | head -c -1 | base64 -d
 }
 
 # Will only take a file and directory, sources it to find all encoded data
