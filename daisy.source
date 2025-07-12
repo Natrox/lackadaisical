@@ -189,9 +189,9 @@ function bak()
 }
 
 alias unbak="UNBAK_MODE=1 bak"
-alias lsa="ls -lah"
-alias lsn="ls -lah --sort=time --reverse"
-alias lss="ls -lah --sort=size --reverse"
+alias lsa="ls -a -l -h"
+alias lsn="ls -a -l -tu -r -h"
+alias lss="ls -a -l -S -r -h"
 
 # Simple version of `cdf`
 function cdf()
