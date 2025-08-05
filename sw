@@ -1,6 +1,6 @@
 #!/bin/sh
 # It just swaps two files
-'
+
 FILE1=$1
 FILE2=$2
 
