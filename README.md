@@ -29,8 +29,6 @@ You can also try out the utilities by simply sourcing the file while running you
     
    These are the included binaries: 
     - calm:       Reduce a process niceness to 0. 
-    - chroot-aio: A chroot wrapper that also takes care of binding 
-                  every required directory and has no options. 
     - cdz:        This utility extracts an archive to /tmp and changes 
                   directory to it in a new shell instance. Upon exit, 
                   the files are wiped. 

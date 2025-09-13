@@ -35,8 +35,6 @@ function daisy_help()
    echo -e ""
    echo -e "These are the included binaries:"
    echo -e " - calm:       Reduce a process niceness to 0."
-   echo -e " - chroot-aio: A chroot wrapper that also takes care of binding"
-   echo -e "               every required directory and has no options."
    echo -e " - cdz:        This utility extracts an archive to /tmp and changes"
    echo -e "               directory to it in a new shell instance. Upon exit,"
    echo -e "               the files are wiped."
