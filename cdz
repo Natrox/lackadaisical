@@ -53,7 +53,7 @@ then
   istar=0
 fi
 
-if (( $NO_ARCHIVEMOUNT == 1 )); then
+if [[ $NO_ARCHIVEMOUNT -eq 1 ]]; then
 	hasmounter=1
 fi
 
