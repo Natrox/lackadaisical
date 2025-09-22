@@ -1,8 +1,9 @@
-#!/bin/bash
+#!/bin/sh
 
 if [[ $DAISY_INTERNAL -ne 1 ]];
 then
-  DAISY_INTERNAL=1 source $DAISY_SOURCE_FILE
+  export DAISY_INTERNAL=1
+  . $(dirname $(realpath $0))/daisy.source
 fi
 
 target=$1
@@ -63,7 +64,7 @@ if (( $hasmounter == 0 )); then
 	istar=1
 	iszip=1
 	israr=1
-fi 
+fi
 
 # Now we set the right command
 if (( $istar == 0 )); then

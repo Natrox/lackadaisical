@@ -1,6 +1,9 @@
-# !/bin/bash
+# !/bin/sh
 # This utility pre-allocs a file and adds execution permissions. It also
 # removes the resulting file if it is empty after the editor closes.
+
+DAISY_INTERNAL=1
+. $(dirname $(realpath $0))/daisy.source
 
 if [[ -z $1 ]];
 then

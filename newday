@@ -14,6 +14,9 @@
 # You can use this for a primitive form of note-taking, but aside from notes -
 # you can store any data this way.
 
+DAISY_INTERNAL=1
+. $(dirname $(realpath $0))/daisy.source
+
 BINSELF=$(basename $0)
 DIR_NAME=ByDate
 ROOT_DIR=$HOME/$DIR_NAME
@@ -49,4 +52,4 @@ test -L "$TODAY_SYM" && rm -rf "$TODAY_SYM"
 mkdir -p "$ROOT_DIR/$YEAR/$MONTH/$DAY"
 cd $ROOT_DIR
 ln -s "./$DIR_NAME/$YEAR/$MONTH/$DAY" "$TODAY_SYM"
-
+exitcode=@?

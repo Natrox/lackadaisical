@@ -1,5 +1,4 @@
-#!/bin/bash
-#LACKSETUP
+#!/bin/sh
 # Calm a process down
 # NEEDS_WORK: cleanup
 #  calm <pid> == only one process
@@ -8,7 +7,12 @@
 #  calm <pid> <bin> .... OK
 # set's NICE value to 0
 # need sudo
+
+DAISY_INTERNAL=1
+. $(dirname $(realpath $0))/daisy.source
+
 PIDS=$@
+
 errorFn()
 {
   echo calm: Invalid operation or no such PID/process \(\"$(echo "$PIDS" | tr '\n' ' ' | cut -c -20)...\"\)
