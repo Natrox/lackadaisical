@@ -38,7 +38,7 @@ function errorFn()
     echo "$BINSELF error ($ERROR): "
     perl -E 'say $!=shift' $ERROR
   fi
-	exit $ERROR
+  exit $ERROR
 }
 
 # Error handling

@@ -17,16 +17,16 @@ function helpFn()
   fi
   echo "Usage: $DAISY_BIN <file1> <file2>"
   echo Swap two files in a filesystem.
-	exit $ERROR
+  exit $ERROR
 }
 
 if [[ $@ == *"--help"*  ]];
 then
-	helpFn
+  helpFn
 elif [[ $@ == '' ]];
 then
-	echo "No arguments specified."
-	helpFn
+  echo "No arguments specified."
+  helpFn
 fi
 
 # We set a trap here, together with 'set -e' above,

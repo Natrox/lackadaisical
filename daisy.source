@@ -231,7 +231,7 @@ function ched()
     then
       if [[ $(realpath "$EDITOR") == "$EDITOR_REAL" ]];
       then
-	available_editors+=("$EDITOR_REAL" "$editor (current choice)")
+  available_editors+=("$EDITOR_REAL" "$editor (current choice)")
       else
         available_editors+=("$EDITOR_REAL", "$editor")
       fi
