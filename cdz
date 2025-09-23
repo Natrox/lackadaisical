@@ -48,8 +48,8 @@ israr=$?
 # TAR archives come in many forms, if none of our tests say it's tar
 # ...but it looks like tar and barks like tar, let's take the shot.
 # Seems to work fairly well for the record.
-RES=$(echo "$target" | grep ".tar")
-if [[ $RES != "" ]];
+res=$(echo "$target" | grep ".tar")
+if [[ $res != "" ]];
 then
   istar=0
 fi

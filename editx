@@ -22,9 +22,9 @@ touch "$1"
 chmod +x "$1" 
 $EDITOR "$1"
 wait $!
-SIZE=$(du "$1" | cut -f 1)
+size=$(du "$1" | cut -f 1)
 
-if [[ $SIZE -eq 0 && $exists -ne 0 ]];
+if [[ $size -eq 0 && $exists -ne 0 ]];
 then
   rm -rf "$1"
 fi

@@ -17,6 +17,6 @@
 DAISY_INTERNAL=1
 . $(dirname $(realpath $0))/daisy.source
 
-SHORT_FILE="$DAISY_CONFIG_FOLDER/.shortcuts"
+short_config_dir="$DAISY_CONFIG_FOLDER/.shortcuts"
 
 
