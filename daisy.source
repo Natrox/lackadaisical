@@ -53,8 +53,12 @@ then
   NEW_INSTALL=1
 fi
 
+# Functions for aliases that are added once, but always available
+daisy_aliasfile="$DAISY_CONFIG_FOLDER"/.daisy_aliases
+touch $daisy_aliasfile
+
 # Source everything in the config folder
-for f in "$DAISY_CONFIG_FOLDER"/*; do
+for f in "$DAISY_CONFIG_FOLDER"; do
     [ -f "$file" ] && source "$f"
 done
 
@@ -276,10 +280,6 @@ function grab
   [[ -z $@ ]] && return;
   awk '{print $'$1'}'
 }
-
-# Functions for aliases that are added once, but always available
-daisy_aliasfile="$DAISY_CONFIG_FOLDER"/.daisy_aliases
-touch $daisy_aliasfile
 
 function daisy_unalias
 {

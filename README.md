@@ -110,7 +110,7 @@ These are the included binaries and utilities:
      Alias for directly sourcing this file from any
      LACKADAISICAL binary. You may use this yourself.
  - grab:
-     Alias for awk "'{print $x}'", where x is a number.
+     Alias for "awk '{print $x}'", where x is a number.
      E.g. "echo 'a b c' | grab 2" returns 'b'.
  - daisy_cbin:
      Contains the name of the current LACKADAISICAL
