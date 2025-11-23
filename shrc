@@ -12,7 +12,7 @@ fi
 
 function md5_opt()
 {
-  if [[ $DAISY_HAS_md5sum -eq 1 ]];
+  if [[ $daisy_has_md5sum -eq 1 ]];
   then
     echo $(md5sum "$1" | awk '{print $1}')
   fi

@@ -26,7 +26,7 @@
 DAISY_INTERNAL=1
 . $(dirname $(realpath $0))/daisy.source
 
-PWD=/
-ALL_BINS=$(cd / && echo $PATH | sed 's/[:]/ /g' |  xargs ls -A | grep -v ":" | sort | uniq)
-OUTPUT=$(printf '%s\n' "-n" $ALL_BINS | grep -i "$1")
-echo "$OUTPUT"
+pwd=/
+all_bins=$(cd / && echo $PATH | sed 's/[:]/ /g' |  xargs ls -A | grep -v ":" | sort | uniq)
+output=$(printf '%s\n' "-n" $all_bins | grep -i "$1")
+echo "$output"
