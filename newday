@@ -14,7 +14,7 @@
 # You can use this for a primitive form of note-taking, but aside from notes -
 # you can store any data this way.
 
-DAISY_INTERNAL=1
+LD_INTERNAL=1
 . $(dirname $(realpath $0))/daisy.source
 
 dir_name=ByDate
@@ -34,7 +34,7 @@ function errorFn()
   error=$?
   if [[ $error -gt 0 ]];
   then
-    echo "$DAISY_BIN error ($error): "
+    echo "$LD_BIN error ($error): "
     perl -E 'say $!=shift' $error
   fi
   exit $error

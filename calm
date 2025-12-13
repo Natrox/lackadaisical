@@ -8,7 +8,7 @@
 # set's NICE value to 0
 # need sudo
 
-DAISY_INTERNAL=1
+LD_INTERNAL=1
 . $(dirname $(realpath $0))/daisy.source
 
 pids=$@

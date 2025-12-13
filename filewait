@@ -1,7 +1,7 @@
 #!/bin/sh
 # A simple utility that waits for a file to become available, infinitely
 
-DAISY_INTERNAL=1
+LD_INTERNAL=1
 . $(dirname $(realpath $0))/daisy.source
 
 file=$@

@@ -3,21 +3,21 @@
 #         Symlinking to the resulting binary with the name of one of the original scripts will trigger
 #         said script. The idea is similar to `busybox`.
 
-DAISY_INTERNAL=1
+LD_INTERNAL=1
 . $(dirname $(realpath $0))/daisy.source
 
 args=$@
 
 function help()
 {
-  echo "$DAISY_BIN is a utility that allows you to generate busybox-style combined binaries."
+  echo "$LD_BIN is a utility that allows you to generate busybox-style combined binaries."
   echo "To access the original functionality of an input binary, you can either use a symlink or"
   echo "call the function like so: 'combi-bin input-bin <input-bin args>."
   echo ""
   echo "> Usage:"
-  echo "Creating boxed binary:        $DAISY_BIN -o <BOXED_BIN> <-s source files> <-p include files verbatim> -i INPUT_BINS ..."
-  echo "<X> Unpacking a boxed binary: $DAISY_BIN -e <BOXED_BIN>"
-  echo "View this screen:             $DAISY_BIN <noargs>"
+  echo "Creating boxed binary:        $LD_BIN -o <BOXED_BIN> <-s source files> <-p include files verbatim> -i INPUT_BINS ..."
+  echo "<X> Unpacking a boxed binary: $LD_BIN -e <BOXED_BIN>"
+  echo "View this screen:             $LD_BIN <noargs>"
   exit 0
 }
 

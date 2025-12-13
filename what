@@ -23,7 +23,7 @@
 #  /usr/sbin/vsftpd
 #
 
-DAISY_INTERNAL=1
+LD_INTERNAL=1
 . $(dirname $(realpath $0))/daisy.source
 
 pwd=/

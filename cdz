@@ -1,8 +1,8 @@
 #!/bin/sh
 
-if [[ $DAISY_INTERNAL -ne 1 ]];
+if [[ $LD_INTERNAL -ne 1 ]];
 then
-  export DAISY_INTERNAL=1
+  export LD_INTERNAL=1
   . $(dirname $(realpath $0))/daisy.source
 fi
 

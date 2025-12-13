@@ -5,9 +5,9 @@
 # and sources the .rc afterwards!
 
 # Source standard setup
-if [[ $DAISY_INTERNAL -ne 1 ]];
+if [[ $LD_INTERNAL -ne 1 ]];
 then
-  DAISY_INTERNAL=1 source $DAISY_SOURCE_FILE
+  LD_INTERNAL=1 source $LD_SOURCE_FILE
 fi
 
 function md5_opt()
