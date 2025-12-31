@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 
 if [[ $LD_INTERNAL -ne 1 ]];
 then

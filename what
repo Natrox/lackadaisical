@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 # Where is the binary?
 # Usage: what [<keyword>]
 # Returns:

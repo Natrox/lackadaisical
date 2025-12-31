@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 # It just swaps two files
 
 export LD_INTERNAL1

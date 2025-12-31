@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 # This script is intended to be run via cron.
 
 # It creates a folder structure in home for the current date in the following format:

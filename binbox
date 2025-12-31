@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 # binbox: Creates a multi-binary script that self-contains the input scripts.
 #         Symlinking to the resulting binary with the name of one of the original scripts will trigger
 #         said script. The idea is similar to `busybox`.

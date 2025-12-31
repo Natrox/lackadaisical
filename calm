@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 # Calm a process down
 # NEEDS_WORK: cleanup
 #  calm <pid> == only one process
