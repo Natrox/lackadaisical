@@ -70,6 +70,15 @@ These are the included binaries and utilities:
      A simple utility. It's effectively an alias for
      "sudo chown -R user:user" on the target dir/file.
      Root permissions required!
+ - sshp:
+     This is a wrapper for `ssh`, the meaning of the 'p' is "Plus".
+     Integrates SSHFS support. If both client and host have SSHFS,
+     this wrapper can be used to connect their file systems.
+     For example, if you need to move files from one machine to
+     another, you could do something like this:
+     "sshp -m /:/mnt/pc -m /home/claire:/home/claire claire@pyon.net"
+     If privilege escalation is necessary for FS access, you will
+     be asked for a password.
  - shrc:
      This tool allows you to edit the RC file for your
      shell in your preferred editor. After saving, the
