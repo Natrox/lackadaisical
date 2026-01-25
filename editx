@@ -1,4 +1,4 @@
-# !/bin/bash
+#!/usr/bin/env bash
 # This utility pre-allocs a file and adds execution permissions. It also
 # removes the resulting file if it is empty after the editor closes.
 

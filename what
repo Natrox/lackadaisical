@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # Where is the binary?
 # Usage: what [<keyword>]
 # Returns:

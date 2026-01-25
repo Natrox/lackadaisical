@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # This script is intended to be run via cron.
 
 # It creates a folder structure in home for the current date in the following format:
@@ -35,7 +35,7 @@ day=$(echo $today | awk -F"-" '{print $3}')
 
 set -e
 
-function errorFn()
+function errorFn
 {
   error=$?
   if [[ $error -gt 0 ]];
@@ -56,4 +56,5 @@ test -L "$today_sym" && rm -rf "$today_sym"
 # Now we can set up today's directory
 mkdir -p "$root_dir/$year/$month/$day"
 ln -s "$root_dir/$year/$month/$day" "$today_sym"
+ln -s "$root_dir" "$today_sym/.tree"
 exitcode=@?

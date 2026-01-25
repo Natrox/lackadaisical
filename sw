@@ -1,7 +1,7 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # It just swaps two files
 
-export LD_INTERNAL1
+LD_INTERNAL1
 . $(dirname $(realpath $0))/daisy.source
 
 file1=$1

@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # A simple utility that waits for a file to become available, infinitely
 
 LD_INTERNAL=1
