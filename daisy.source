@@ -1,4 +1,3 @@
-#!/usr/bin/bash
 #!/usr/bin/env -S echo "This file can only be sourced, not run stand-alone."
 # LACKADAISICAL SOURCE-ABLE FILE
 
@@ -25,6 +24,7 @@ function ld_dbg
   then
     $@
   fi
+  echo
 }
 
 # Variables for use in other utilities
@@ -316,13 +316,7 @@ function daisy_reload
 
 function ldrc
 {
-  if [[ $1 == "-e" ]];
-  then
-    daisy_editor "$LD_ESOURCEFILE"
-  else
-    daisy_editor "$LD_SOURCE_FILE"
-  fi
-
+  daisy_editor "$LD_SOURCE_FILE"
   LD_INTERNAL=0 source "$LD_SOURCE_FILE"
 }
 
@@ -485,6 +479,7 @@ function clip
 
   # Export the variable
   export LD_CLIP="$data"
+  echo "Variable set to \"$LD_CLIP\"."
 }
 
 function daisy_unalias
@@ -543,7 +538,7 @@ function daisy_backup
   for f in `find "$LD_CONFIG_FOLDER" -name "*.src" -type f`;
   do
     bak "$f"
-  done
+  done 
 }
 
 function daisy_clear
@@ -555,7 +550,7 @@ function daisy_clear
     echo "Removing config file: $f"
     rm -rf "$f"
   done
-
+  
   echo "Config cleared. Use 'daisy_restore' if you would like to undo this."
   daisy_reload
 }
@@ -567,7 +562,7 @@ function daisy_restore
     unbak "$f"
     bak "$f" 1>/dev/null
   done
-
+  
   echo "Config restored. Backups have been retained."
   daisy_reload
 }

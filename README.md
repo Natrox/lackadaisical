@@ -1,5 +1,5 @@
 ---*This project is still under heavy development!*---
-\Please do not delete this file, as it is used to display help information.
+Please do not delete this file, as it is used to display help information.
 
 # L A C K A D A I S I C A L
 A collection of easy-to-understand, easy-to-use scripts, functions and aliases. Designed to be beginner-friendly but also useful!
