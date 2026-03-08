@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/usr/bin/env bash
 # Simple program that changes ownership to the current
 # user, recursively.
 
@@ -14,4 +14,4 @@ then
   exit 2
 fi
 
-sudo chown -R $(whoami):$(whoami) $@
+sudo chown -R $(whoami):$(whoami) "$@"

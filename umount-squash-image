@@ -1,0 +1,18 @@
+#!/bin/bash
+DIR="$@"
+DIR=$(readlink -f "$DIR")
+DIR_SHORT=$(basename $DIR)
+mkdir -p "$DIR"
+
+OVERLAY_ROOT=$(readlink -f "${DIR}/..")/.squashfs/${DIR_SHORT}
+OVERLAY_UPPER=${OVERLAY_ROOT}/upper
+OVERLAY_LOWER=${OVERLAY_ROOT}/lower
+OVERLAY_WORK=${OVERLAY_ROOT}/work
+OVERLAY_TARG=$DIR
+
+sudo umount -R "$OVERLAY_ROTO"
+sudo umount -R "$OVERLAY_LOWER"
+sudo umount -R "$OVERLAY_TARG"
+sudo umount -R "$DIR"
+
+echo "SquashFS filesystem has been unmounted."
