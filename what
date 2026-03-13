@@ -26,7 +26,10 @@
 LD_INTERNAL=1
 . $(dirname $(realpath $0))/daisy.source
 
-pwd=/
-all_bins=$(cd / && echo $PATH | sed 's/[:]/ /g' |  xargs ls -A | grep -v ":" | sort | uniq)
-output=$(printf '%s\n' "-n" $all_bins | grep -i "$1")
-echo "$output"
+all_bins=$(compgen -c | sort -u)
+
+if [[ -n "$1" ]]; then
+  echo "$all_bins" | grep -i "$1"
+else
+  echo "$all_bins"
+fi
