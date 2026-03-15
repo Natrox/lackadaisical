@@ -47,7 +47,7 @@ These are the included binaries and utilities:
      archivemount` if you have it installed.
      Use "--check" to only check if a file is an archive.
      It returns 0 if it is, 1 otherwise.
- - SquashFS tools (squasher):
+ - squasher:
      These convenient set of tools allow you to easily create
      XZ-compressed SquashFS images from existing folders to save
      disk space. The resulting folder is still writable since it is
@@ -74,7 +74,7 @@ These are the included binaries and utilities:
      not exist yet. When the file appears on disk, the
      tool quits and simply returns the filename. This
      can be used in personal workflows to stall a longer
-     command that relies on the existence of said file.=    
+     command that relies on the existence of said file.
  - agenda:
      Sets up a folder that is backed by a date-based tree
      directory structure. Requires an argument for the name
