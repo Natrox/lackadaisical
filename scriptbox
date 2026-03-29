@@ -36,7 +36,8 @@ case_cm2="  exec help_fn"
 case_cm3="  ;;"
 case_p2="esac"
 
-func_p1="function $OPTION_fn() {"
+func_p1="function $OPTION_fn()
+{"
 func_p2="  exit($?)"
 func_p3="}"
 

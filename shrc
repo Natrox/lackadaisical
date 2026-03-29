@@ -14,5 +14,5 @@ shellname=$(basename $SHELL)
 rc_name="."$shellname"rc"
 rc_path="$HOME/$rc_name"
 
-daisy_editor "$rc_path"
+daisy editor "$rc_path"
 source "$rc_path"

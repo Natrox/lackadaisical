@@ -6,7 +6,8 @@ ssh_args=()
 remote_port=$((10000 + RANDOM % 10000))
 local_user=$(whoami)
 
-usage() {
+usage()
+{
     echo "Usage: sshp -m <local>:<remote> [user@]host [ssh_options]"
     exit 1
 }
