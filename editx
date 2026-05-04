@@ -20,7 +20,7 @@ fi
 
 touch "$1"
 chmod +x "$1"
-daisy_editor "$1"
+daisy editor "$1"
 
 if [[ ! -s "$1" && $existed -eq 0 ]]; then
   rm -f "$1"
