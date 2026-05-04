@@ -56,6 +56,8 @@ take the same folder argument:
 < editx >
 ················································································
 Uses your standard CLI editor to create/modify a file and make it executable.
+If the executable already exists in path, it will edit that instead.
+Should you not want this behavior, call the utility with the -n switch.
 ················································································
 
 < filewait >
@@ -139,11 +141,6 @@ A simple alias for `ls -lah --sort=time --reverse`.
 A simple alias for `ls -lah --sort=size --reverse`.
 ················································································
 
-< editbin >
-················································································
-An alias for `editx $\(which <x>\)`. Saves on typing.
-················································································
-
 < editpeco >
 ················································································
 This function uses peco+tree like `cdp`, but opens your editor on the selected
@@ -184,6 +181,7 @@ shell as "LD_CLIP".
 ················································································
 Edits daisy.source and re-sources it, similarly to shrc. Append "-e" to edit
 "extra.src", to add custom functions in the lackadaisical namespace.
+Append "-d" to edit "daisy.command.source".
 ················································································
 
 < daisy reload >
@@ -195,11 +193,6 @@ Re-sources daisy.source. Essentially `ldrc` without editing.
 ················································································
 Alias for `awk '{print $x}'`, where x is a number. E.g. `echo 'a b c' | grab 2`
 returns 'b'.
-················································································
-
-< daisy cbin >
-················································································
-Contains the name of the current LACKADAISICAL binary being run.
 ················································································
 
 < daisy enc >
@@ -292,12 +285,6 @@ functions provided by `lackadaisical`.
  - help                         Shows fully formatted help entries for every
                                 function listed by "daisy list" (recommended
                                 for first-time users).
-················································································
-
-< daisy welcome >
-················································································
-Showws some basic post-installation information about LACKADAISICAL and how to
-use it.
 ················································································
 <!-- --- END OF DAISY HELP --- -->
 ```
