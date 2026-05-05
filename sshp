@@ -13,16 +13,18 @@ usage()
 }
 
 while [[ $# -gt 0 ]]; do
-    case "$1" in
-        -m)
-            if [[ -z "$2" ]]; then echo "Error: -m requires argument"; exit 1; fi
-            mounts+=("$2")
-            shift 2
-            ;;
-        *)
-            ssh_args+=("$1")
-            shift
-            ;;
+  case "$1" in
+    -m)
+      if [[ -z "$2" ]]; then
+        echo "Error: -m requires argument"; exit 1;
+      fi
+      mounts+=("$2")
+      shift 2
+      ;;
+    *)
+      ssh_args+=("$1")
+      shift
+      ;;
     esac
 done
 
@@ -48,9 +50,9 @@ done
 
 remote_script="
     if ! command -v sshfs >/dev/null 2>&1; then
-        echo 'WARNING: \"sshfs\" not found on remote host.'
+      echo 'WARNING: \"sshfs\" not found on remote host.'
     else
-        ${mount_logic}
+      ${mount_logic}
     fi
     \${SHELL:-bash};
     ${unmount_logic}

@@ -2,7 +2,7 @@
 # A simple utility that waits for a file to become available, infinitely
 
 LD_INTERNAL=1
-. $(dirname $(realpath $0))/daisy.source
+. $(dirname $(realpath $0))/ld.source
 
 file=$@
 while [ ! -f "$file" ]

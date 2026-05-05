@@ -2,7 +2,7 @@
 # It just swaps two files
 
 LD_INTERNAL1
-. $(dirname $(realpath $0))/daisy.source
+. $(dirname $(realpath $0))/ld.source
 
 file1=$1
 file2=$2

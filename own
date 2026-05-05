@@ -3,7 +3,7 @@
 # user, recursively.
 
 LD_INTERNAL=1
-. $(dirname $(realpath $0))/daisy.source
+. $(dirname $(realpath $0))/ld.source
 
 if [[ -z "$1" ]]; then
   echo "$LD_BIN: Quickly take ownership of files/folders."

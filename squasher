@@ -147,8 +147,8 @@ case "$COMMAND" in
   destroy)
     if [[ ! -f "$DIR/.needs_mount" ]]; then
       if ! mountpoint -q "$DIR"; then
-        echo "Error: $DIR is not a SquashFS directory."
-        exit 1
+  echo "Error: $DIR is not a SquashFS directory."
+  exit 1
       fi
     fi
 

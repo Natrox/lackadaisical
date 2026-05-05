@@ -4,19 +4,20 @@
 if [[ $LD_INTERNAL -ne 1 ]]
 then
   LD_INTERNAL=1
-  . $(dirname $(realpath $0))/daisy.source
+  . $(dirname $(realpath $0))/ld.source
 fi
 
 is_archive()
 {
   local file="$1"
   local mime_type=$(file --mime-type -b "$file")
-  
-  if [[ $mime_type == *"tar"* || $file == *.tar* || $mime_type == "application/zip" || $mime_type == "application/x-rar" ]]
+
+  if [[ $mime_type == *"tar"* || $file == *.tar* || \
+        $mime_type == "application/zip" || $mime_type == "application/x-rar" ]]
   then
     return 0
   fi
-  
+
   if command -v archivemount >/dev/null 2>&1
   then
     local test_dir=$(mktemp -d /tmp/cdz_check.XXXXXXXX)
@@ -29,7 +30,7 @@ is_archive()
     rmdir "$test_dir"
     return $result
   fi
-  
+
   return 1
 }
 

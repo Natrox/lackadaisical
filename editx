@@ -3,7 +3,13 @@
 # removes the resulting file if it is empty after the editor closes.
 
 LD_INTERNAL=1
-. $(dirname $(realpath $0))/daisy.source
+. $(dirname $(realpath $0))/ld.source
+
+use_path=1
+if [[ $1 == "-n" ]]; then
+  shift
+  use_path=0
+fi
 
 if [[ -z $1 ]];
 then
@@ -13,7 +19,7 @@ fi
 
 if [[ -z "${EDITOR}" ]];
 then
-  # ched is defined in daisy.source
+  # ched is defined in ld.source
   ched "EDITOR env variable not set! You will have to set it yourself in the next screen."
 fi
 
@@ -23,7 +29,7 @@ file_in_path=$(whereis $1 | awk '{print $2}')
 path_exist=0
 
 [[ -e "$file" ]] && file_exist=1
-[[ -n "$file_in_path" ]] && path_exist=1
+[[ $use_path == 1 ]] && [[ -n "$file_in_path" ]] && path_exist=1
 
 if [[ $path_exist == 1 && $file_exist == 0 ]]; then
   file=$file_in_path
@@ -37,14 +43,14 @@ elif [[ $path_exist == 1 && $file_exist == 1 ]]; then
 
     case "$choice" in
       1)
-         file=$file
-         ;;
+        file=$file
+        ;;
       2|"")
-         file="$file_in_path"
-         ;;
+        file="$file_in_path"
+       ;;
       *)
-         file="$file_in_path"
-         ;;
+        file="$file_in_path"
+       ;;
     esac
   fi
 fi
