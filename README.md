@@ -1,6 +1,6 @@
 Please do not delete this file, as it is used to display help information.
 
-# L A C K A D A I S I C A L
+# L A C K A D A I S I C A L v1
 A collection of easy-to-understand, easy-to-use scripts, functions and aliases. 
 Designed to be beginner-friendly but also useful! Contains several tools you 0ccould
 
